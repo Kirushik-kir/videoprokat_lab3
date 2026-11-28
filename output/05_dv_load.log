@@ -1,0 +1,44 @@
+SET
+SELECT 1
+INSERT 0 5
+INSERT 0 6
+INSERT 0 8
+INSERT 0 3
+INSERT 0 5
+INSERT 0 8
+INSERT 0 12
+INSERT 0 5
+INSERT 0 5
+INSERT 0 6
+INSERT 0 6
+INSERT 0 8
+INSERT 0 8
+INSERT 0 3
+INSERT 0 12
+INSERT 0 12
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+CREATE VIEW
+COMMENT
+     object_name     | rows_count 
+---------------------+------------
+ hub_client          |          6
+ hub_copy            |          8
+ hub_film            |          5
+ hub_genre           |          3
+ lnk_film_copy       |          8
+ lnk_film_genre      |          5
+ lnk_rental          |         12
+ sat_client_contact  |          6
+ sat_client_identity |          6
+ sat_copy_static     |          8
+ sat_copy_status     |          8
+ sat_film_desc       |          5
+ sat_film_price      |          5
+ sat_genre           |          3
+ sat_rental_facts    |         12
+ sat_rental_status   |         12
+(16 rows)
+

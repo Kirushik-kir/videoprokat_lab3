@@ -1,0 +1,32 @@
+psql:scripts/01_3nf_schema.sql:13: NOTICE:  drop cascades to 6 other objects
+DETAIL:  drop cascades to table video_3nf.genre
+drop cascades to table video_3nf.film
+drop cascades to table video_3nf.client
+drop cascades to table video_3nf.film_copy
+drop cascades to table video_3nf.rental
+drop cascades to view video_3nf.v_rental_detail
+DROP SCHEMA
+CREATE SCHEMA
+SET
+CREATE TABLE
+COMMENT
+COMMENT
+CREATE TABLE
+COMMENT
+COMMENT
+COMMENT
+CREATE TABLE
+COMMENT
+COMMENT
+CREATE TABLE
+COMMENT
+COMMENT
+CREATE TABLE
+COMMENT
+COMMENT
+COMMENT
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX

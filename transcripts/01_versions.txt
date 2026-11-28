@@ -1,0 +1,12 @@
+$ /opt/homebrew/opt/postgresql@16/bin/psql --version
+psql (PostgreSQL) 16.16 (Homebrew)
+
+$ /opt/homebrew/opt/postgresql@16/bin/pg_isready -h /tmp -p 55432
+/tmp:55432 - accepting connections
+
+$ psql -h /tmp -p 55432 -U postgres -d videolab -c "SELECT version();"
+                                                  version
+---------------------------------------------------------------------------------------------------------------
+ PostgreSQL 16.16 (Homebrew) on aarch64-apple-darwin25.6.0,
+ compiled by Apple clang version 21.0.0 (clang-2100.4.1.1), 64-bit
+(1 row)

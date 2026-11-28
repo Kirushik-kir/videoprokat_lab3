@@ -1,0 +1,14 @@
+                     Table "video_dv.sat_rental_status"
+   Column    |            Type             | Collation | Nullable | Default 
+-------------+-----------------------------+-----------+----------+---------
+ rental_sk   | bigint                      |           | not null | 
+ load_dts    | timestamp without time zone |           | not null | 
+ returned_on | date                        |           |          | 
+ status      | character varying(20)       |           | not null | 
+ rec_src     | character varying(50)       |           | not null | 
+Indexes:
+    "sat_rental_status_pkey" PRIMARY KEY, btree (rental_sk, load_dts)
+    "idx_sat_rental_stat_dts" btree (load_dts DESC)
+Foreign-key constraints:
+    "sat_rental_status_rental_sk_fkey" FOREIGN KEY (rental_sk) REFERENCES video_dv.lnk_rental(rental_sk)
+

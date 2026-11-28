@@ -1,0 +1,9 @@
+$ psql -d videolab -f scripts/02_3nf_data.sql
+ table_name | rows_count 
+------------+------------
+ client     |          6
+ film       |          5
+ film_copy  |          8
+ genre      |          3
+ rental     |         12
+(5 rows)

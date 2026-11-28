@@ -1,0 +1,17 @@
+SET
+INSERT 0 3
+INSERT 0 5
+INSERT 0 6
+INSERT 0 8
+INSERT 0 12
+CREATE VIEW
+COMMENT
+ table_name | rows_count 
+------------+------------
+ client     |          6
+ film       |          5
+ film_copy  |          8
+ genre      |          3
+ rental     |         12
+(5 rows)
+

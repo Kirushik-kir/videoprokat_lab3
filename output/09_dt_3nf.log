@@ -1,0 +1,10 @@
+            List of relations
+  Schema   |   Name    | Type  |  Owner   
+-----------+-----------+-------+----------
+ video_3nf | client    | table | postgres
+ video_3nf | film      | table | postgres
+ video_3nf | film_copy | table | postgres
+ video_3nf | genre     | table | postgres
+ video_3nf | rental    | table | postgres
+(5 rows)
+
